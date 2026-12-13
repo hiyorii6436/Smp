@@ -1,0 +1,39 @@
+{
+  "DO_NOT_CHANGE_IT": 2,
+  "modpackName": "",
+  "modpackHost": true,
+  "generateModpackOnStart": true,
+  "syncedFiles": [
+    "!/kubejs/server_scripts/**",
+    "/mods/*.jar",
+    "/kubejs/**",
+    "/emotes/*"
+  ],
+  "allowEditsInFiles": [
+    "/config/**",
+    "/options.txt"
+  ],
+  "forceCopyFilesToStandardLocation": [],
+  "nonModpackFilesToDelete": {},
+  "autoExcludeServerSideMods": true,
+  "autoExcludeUnnecessaryFiles": true,
+  "requireAutoModpackOnClient": true,
+  "nagUnModdedClients": true,
+  "nagMessage": "This server provides dedicated modpack through AutoModpack!",
+  "nagClickableMessage": "Click here to get the AutoModpack!",
+  "nagClickableLink": "https://modrinth.com/project/automodpack",
+  "bindAddress": "15.235.217.54:10384",
+  "bindPort": 10384,
+  "addressToSend": "silentnexus849.mcsh.gg",
+  "portToSend": 10384,
+  "disableInternalTLS": false,
+  "requireMagicPackets": false,
+  "updateIpsOnEveryStart": false,
+  "bandwidthLimit": 0,
+  "validateSecrets": true,
+  "secretLifetime": 336,
+  "selfUpdater": false,
+  "acceptedLoaders": [
+    "fabric"
+  ]
+}
